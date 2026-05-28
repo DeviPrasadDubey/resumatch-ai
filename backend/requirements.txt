@@ -1,0 +1,50 @@
+# ─── Web framework ────────────────────────────────────────────────────────────
+fastapi==0.111.0
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+# ─── Validation / settings ────────────────────────────────────────────────────
+pydantic==2.7.0
+pydantic-settings==2.2.1
+
+# ─── Database ─────────────────────────────────────────────────────────────────
+sqlalchemy==2.0.29
+alembic==1.13.1
+asyncpg==0.29.0          # async PostgreSQL driver
+
+# ─── Cache ────────────────────────────────────────────────────────────────────
+redis==5.0.4
+
+# ─── AI / LLM ─────────────────────────────────────────────────────────────────
+anthropic==0.25.0
+
+# ─── ML / NLP ─────────────────────────────────────────────────────────────────
+sentence-transformers==2.7.0
+scikit-learn==1.4.2
+numpy==1.26.4
+pandas==2.2.2
+spacy==3.7.4
+yake==0.4.8
+
+# ─── Document parsing ─────────────────────────────────────────────────────────
+PyMuPDF==1.24.2           # PDF parsing  →  import fitz
+python-docx==1.1.0        # DOCX parsing →  from docx import Document
+
+# ─── Report generation ────────────────────────────────────────────────────────
+reportlab==4.1.0
+
+# ─── HTTP / async I/O ─────────────────────────────────────────────────────────
+httpx==0.27.0
+aiofiles==23.2.1
+
+# ─── Security ─────────────────────────────────────────────────────────────────
+python-jose==3.3.0        # JWT tokens
+passlib==1.7.4            # password hashing
+
+# ─── Environment ──────────────────────────────────────────────────────────────
+python-dotenv==1.0.1
+
+# ─── Testing ──────────────────────────────────────────────────────────────────
+pytest==8.2.0
+pytest-asyncio==0.23.7
+httpx==0.27.0             # test client (already pinned above)
